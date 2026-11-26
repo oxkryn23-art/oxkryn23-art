@@ -1,7 +1,6 @@
 ### Hi, I'm oxkryn
 
-I build browser games and web apps, mostly in TypeScript, Node.js and Python, and I like owning a project end to end:
-the design, the game logic on the server, the client, the art pipeline and the tests.
+I build browser games and web apps, mostly in TypeScript, Node.js and Python.
 
 **Featured projects**
 
